@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hani &amp; Vishal — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <!-- Floating Audio Toggle -->
+  <button id="audio-toggle" class="audio-btn" aria-label="Toggle wedding music" title="Toggle Music">
+    <svg id="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+    <svg id="icon-sound-off" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- SECTION 1: ROYAL DOORS INTRO OVERLAY -->
+  <div id="door-overlay" class="door-overlay">
+    <!-- Left Door -->
+    <div class="door door-left">
+      <div class="door-border-inner">
+        <div class="door-vine door-vine-left">
+          <svg viewBox="0 0 180 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="stemG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D4AF37"/>
+                <stop offset="100%" stop-color="#8E6B1E"/>
+              </linearGradient>
+              <radialGradient id="lotusG" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#FFF0F3"/>
+                <stop offset="65%" stop-color="#F2A9B8"/>
+                <stop offset="100%" stop-color="#D47488"/>
+              </radialGradient>
+            </defs>
+            <path d="M90 232 C72 190, 108 148, 82 104 C62 70, 96 42, 102 18" stroke="url(#stemG)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M84 155 C115 148, 134 128, 144 108" stroke="#7E9358" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M80 112 C50 108, 34 86, 28 66" stroke="#7E9358" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M88 64 C112 58, 128 46, 136 32" stroke="#7E9358" stroke-width="2" stroke-linecap="round"/>
+            <path d="M84 178 C64 172, 56 156, 68 148 C78 154, 84 166, 84 178 Z" fill="#6F844B" stroke="#C99E32" stroke-width="0.9"/>
+            <path d="M90 132 C112 126, 120 112, 108 104 C98 110, 92 120, 90 132 Z" fill="#7F9658" stroke="#C99E32" stroke-width="0.9"/>
+            <g transform="translate(88, 132)">
+              <ellipse cx="0" cy="-6" rx="14" ry="22" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.2"/>
+              <ellipse cx="-14" cy="-2" rx="11" ry="18" transform="rotate(-28)" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <ellipse cx="14" cy="-2" rx="11" ry="18" transform="rotate(28)" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <ellipse cx="-22" cy="5" rx="8" ry="13" transform="rotate(-48)" fill="#EFA2B2" stroke="#C99E32" stroke-width="1"/>
+              <ellipse cx="22" cy="5" rx="8" ry="13" transform="rotate(48)" fill="#EFA2B2" stroke="#C99E32" stroke-width="1"/>
+              <circle cx="0" cy="4" r="6" fill="#E8A838"/>
+            </g>
+            <g transform="translate(103, 24)">
+              <ellipse cx="0" cy="0" rx="10" ry="16" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <path d="M-8 8 Q0 16 8 8" fill="#6F844B"/>
+            </g>
+            <g transform="translate(143, 102) rotate(32)">
+              <ellipse cx="0" cy="0" rx="8" ry="13" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1"/>
+            </g>
+          </svg>
+        </div>
+        <div class="door-divider-line"></div>
+        <div class="door-elephant door-elephant-left">
+          <img src="assets/royal-elephant.png" alt="Royal Ceremonial Elephant" class="elephant-img" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Door -->
+    <div class="door door-right">
+      <div class="door-border-inner">
+        <div class="door-vine door-vine-right">
+          <svg viewBox="0 0 180 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M90 232 C72 190, 108 148, 82 104 C62 70, 96 42, 102 18" stroke="url(#stemG)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M84 155 C115 148, 134 128, 144 108" stroke="#7E9358" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M80 112 C50 108, 34 86, 28 66" stroke="#7E9358" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M88 64 C112 58, 128 46, 136 32" stroke="#7E9358" stroke-width="2" stroke-linecap="round"/>
+            <path d="M84 178 C64 172, 56 156, 68 148 C78 154, 84 166, 84 178 Z" fill="#6F844B" stroke="#C99E32" stroke-width="0.9"/>
+            <path d="M90 132 C112 126, 120 112, 108 104 C98 110, 92 120, 90 132 Z" fill="#7F9658" stroke="#C99E32" stroke-width="0.9"/>
+            <g transform="translate(88, 132)">
+              <ellipse cx="0" cy="-6" rx="14" ry="22" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.2"/>
+              <ellipse cx="-14" cy="-2" rx="11" ry="18" transform="rotate(-28)" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <ellipse cx="14" cy="-2" rx="11" ry="18" transform="rotate(28)" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <ellipse cx="-22" cy="5" rx="8" ry="13" transform="rotate(-48)" fill="#EFA2B2" stroke="#C99E32" stroke-width="1"/>
+              <ellipse cx="22" cy="5" rx="8" ry="13" transform="rotate(48)" fill="#EFA2B2" stroke="#C99E32" stroke-width="1"/>
+              <circle cx="0" cy="4" r="6" fill="#E8A838"/>
+            </g>
+            <g transform="translate(103, 24)">
+              <ellipse cx="0" cy="0" rx="10" ry="16" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1.1"/>
+              <path d="M-8 8 Q0 16 8 8" fill="#6F844B"/>
+            </g>
+            <g transform="translate(143, 102) rotate(32)">
+              <ellipse cx="0" cy="0" rx="8" ry="13" fill="url(#lotusG)" stroke="#C99E32" stroke-width="1"/>
+            </g>
+          </svg>
+        </div>
+        <div class="door-divider-line"></div>
+        <div class="door-elephant door-elephant-right">
+          <img src="assets/royal-elephant.png" alt="Royal Ceremonial Elephant" class="elephant-img mirrored" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Center Cream Card -->
+    <div id="door-center-card" class="door-center-card">
+      <div class="door-center-inner">
+        <img src="assets/hv-monogram.jpg" alt="Hani &amp; Vishal Monogram" class="door-monogram-img" />
+        <p class="devanagari-mantra">।। શ્રી ગણેશાય નમઃ ।।</p>
+        <p class="door-invite-text">
+          With the divine blessings of<br />
+          Shree Umiya Mataji &amp; Shree Ganesh,<br />
+          we cordially invite you to the<br />
+          wedding celebration of...
+        </p>
+        <button id="tap-to-open-btn" class="mughal-ticket-btn">
+          <svg class="ticket-bg" viewBox="0 0 210 52" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M18 4 H192 C194 12, 200 18, 206 26 C200 34, 194 40, 192 48 H18 C16 40, 10 34, 4 26 C10 18, 16 12, 18 4 Z"
+                  fill="#841B27" stroke="#D4AF37" stroke-width="1.8"/>
+            <path d="M21 8 H189 C191 14, 196 20, 201 26 C196 32, 191 38, 189 44 H21 C19 38, 14 32, 9 26 C14 20, 19 14, 21 8 Z"
+                  fill="none" stroke="rgba(245, 224, 163, 0.45)" stroke-width="1"/>
+          </svg>
+          <span>Tap to open</span>
+        </button>
+      </div>
+      <div class="bottom-handle-bar"></div>
+    </div>
+  </div>
+
+  <!-- MAIN SCROLLABLE WEBSITE -->
+  <main id="main-content">
+    <!-- SECTION 2: HERO MANDAP COURTYARD -->
+    <section id="hero" class="hero-section">
+      <img src="assets/hero-mandap.jpg" alt="Royal Palace Wedding Mandap" class="hero-bg-img" />
+      <div class="hero-overlay-gradient"></div>
+      <div id="mandap-couple" class="mandap-couple-wrap">
+        <div class="mandap-warm-glow"></div>
+        <img src="assets/mandap-couple.png" alt="Hani and Vishal under the Mandap" class="mandap-couple-img" />
+      </div>
+      <div class="hero-title-wrap">
+        <h1 class="couple-title">
+          <span class="name-primary">Hani</span>
+          <span class="name-amp">&amp;</span>
+          <span class="name-secondary">Vishal</span>
+        </h1>
+      </div>
+      <div class="scroll-cue">
+        <div class="scroll-pill"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 & 4: FAMILY DETAILS SCROLLS -->
+    <section id="family-scrolls" class="cream-damask-section family-section">
+      <!-- Scroll 1: Bride -->
+      <div class="royal-scroll-wrapper reveal-on-scroll">
+        <div class="scroll-roller scroll-roller-top">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-parchment">
+          <div class="scroll-inner-content">
+            <h2 class="scroll-person-name">Chi. Hani (Aus.)</h2>
+            <p class="scroll-relation-label">Beloved Daughter of</p>
+            <p class="scroll-parent-names">
+              Smt. Nitaben Shaileshbhai Patel<br />
+              <span class="amp-small">&amp;</span><br />
+              Shri Shaileshbhai Amrutlal Patel
+            </p>
+            <p class="scroll-relation-label">Native &amp; Residence</p>
+            <p class="scroll-parent-names">
+              Kharnusa Nivasi (Currently Gandhinagar)<br />
+              10, Ashwavilla Bunglows, Raysan, Gandhinagar
+            </p>
+          </div>
+        </div>
+        <div class="scroll-roller scroll-roller-bottom">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-hanging-ornament" aria-hidden="true">
+          <svg viewBox="0 0 80 60" fill="none">
+            <path d="M40 2 L40 16" stroke="#C99E32" stroke-width="2"/>
+            <path d="M22 14 C30 8, 50 8, 58 14 C48 22, 32 22, 22 14 Z" fill="#7A8F55" stroke="#C99E32" stroke-width="1"/>
+            <path d="M40 16 C48 26, 52 38, 40 52 C28 38, 32 26, 40 16 Z" fill="#D4AF37" stroke="#8E6B1E" stroke-width="1.2"/>
+            <circle cx="40" cy="30" r="4" fill="#681320"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Scroll 2: Groom -->
+      <div class="royal-scroll-wrapper reveal-on-scroll">
+        <div class="scroll-roller scroll-roller-top">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-parchment">
+          <div class="scroll-inner-content">
+            <h2 class="scroll-person-name">Chi. Vishal (Aus.)</h2>
+            <p class="scroll-relation-label">Beloved Son of</p>
+            <p class="scroll-parent-names">
+              Smt. Sangitaben Maheshbhai Patel<br />
+              <span class="amp-small">&amp;</span><br />
+              Shri Maheshbhai Khodidas Patel
+            </p>
+            <p class="scroll-relation-label">Native &amp; Residence</p>
+            <p class="scroll-parent-names">
+              Mahadevpura Nivasi<br />
+              (Currently Ahmedabad)
+            </p>
+            <div class="lotus-divider-svg" aria-hidden="true">
+              <svg viewBox="0 0 320 48" fill="none">
+                <path d="M20 24 Q90 12 135 24" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M300 24 Q230 12 185 24" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M55 24 C65 14, 80 18, 85 24 C80 30, 65 34, 55 24 Z" stroke="#D4AF37" stroke-width="1.2" fill="rgba(212,175,55,0.2)"/>
+                <path d="M265 24 C255 14, 240 18, 235 24 C240 30, 255 34, 265 24 Z" stroke="#D4AF37" stroke-width="1.2" fill="rgba(212,175,55,0.2)"/>
+                <g transform="translate(160, 24)">
+                  <ellipse cx="0" cy="-2" rx="10" ry="16" fill="#F6C3CE" stroke="#D4AF37" stroke-width="1.2"/>
+                  <ellipse cx="-11" cy="2" rx="8" ry="13" transform="rotate(-32)" fill="#F9D8DF" stroke="#D4AF37" stroke-width="1"/>
+                  <ellipse cx="11" cy="2" rx="8" ry="13" transform="rotate(32)" fill="#F9D8DF" stroke="#D4AF37" stroke-width="1"/>
+                  <circle cx="0" cy="4" r="4" fill="#E8A838"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-roller scroll-roller-bottom">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+      </div>
+
+      <div class="gold-diamond-divider"></div>
+    </section>
+
+    <!-- SECTION 5: SAVE THE DATE SLOT-MACHINE REVEAL -->
+    <section id="save-the-date" class="cream-damask-section save-date-section">
+      <div class="save-date-stage">
+        <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+        <!-- Ornate Lotus Crown -->
+        <div class="lotus-crown-wrap">
+          <svg class="lotus-crown-svg" viewBox="0 0 360 175" fill="none">
+            <defs>
+              <linearGradient id="crownPetal" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D96846"/>
+                <stop offset="100%" stop-color="#7B1918"/>
+              </linearGradient>
+            </defs>
+            <path d="M180 20 C168 48, 162 72, 180 102 C198 72, 192 48, 180 20 Z" fill="url(#crownPetal)" stroke="#D4AF37" stroke-width="1.5"/>
+            <path d="M180 102 C152 80, 142 52, 158 34 C172 52, 178 78, 180 102 Z" fill="#A62D24" stroke="#D4AF37" stroke-width="1.2"/>
+            <path d="M180 102 C208 80, 218 52, 202 34 C188 52, 182 78, 180 102 Z" fill="#A62D24" stroke="#D4AF37" stroke-width="1.2"/>
+            <path d="M180 102 C136 90, 126 65, 142 52 C156 68, 168 85, 180 102 Z" fill="#D2643E" stroke="#D4AF37" stroke-width="1.1"/>
+            <path d="M180 102 C224 90, 234 65, 218 52 C204 68, 192 85, 180 102 Z" fill="#D2643E" stroke="#D4AF37" stroke-width="1.1"/>
+            <path d="M164 104 C126 118, 90 108, 58 86" stroke="#5B6E41" stroke-width="2.2" fill="none"/>
+            <path d="M136 112 C110 136, 86 132, 64 124" stroke="#5B6E41" stroke-width="1.8" fill="none"/>
+            <ellipse cx="56" cy="82" rx="10" ry="14" transform="rotate(-35 56 82)" fill="#F3B8C2" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="92" cy="74" rx="9" ry="13" transform="rotate(-15 92 74)" fill="#F6CCD4" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="122" cy="64" rx="8" ry="12" transform="rotate(-10 122 64)" fill="#F3B8C2" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="64" cy="124" rx="8" ry="12" transform="rotate(-65 64 124)" fill="#F6CCD4" stroke="#5B6E41" stroke-width="1"/>
+            <path d="M196 104 C234 118, 270 108, 302 86" stroke="#5B6E41" stroke-width="2.2" fill="none"/>
+            <path d="M224 112 C250 136, 274 132, 296 124" stroke="#5B6E41" stroke-width="1.8" fill="none"/>
+            <ellipse cx="304" cy="82" rx="10" ry="14" transform="rotate(35 304 82)" fill="#F3B8C2" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="268" cy="74" rx="9" ry="13" transform="rotate(15 268 74)" fill="#F6CCD4" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="238" cy="64" rx="8" ry="12" transform="rotate(10 238 64)" fill="#F3B8C2" stroke="#5B6E41" stroke-width="1"/>
+            <ellipse cx="296" cy="124" rx="8" ry="12" transform="rotate(65 296 124)" fill="#F6CCD4" stroke="#5B6E41" stroke-width="1"/>
+            <path d="M180 20 L180 6" stroke="#5B6E41" stroke-width="1.8"/>
+            <ellipse cx="180" cy="10" rx="7" ry="11" fill="#F3B8C2" stroke="#5B6E41" stroke-width="1"/>
+          </svg>
+        </div>
+
+        <!-- Elephants + Mughal Cartouche Date Reels Row (18 JAN 2027) -->
+        <div class="save-date-row">
+          <div class="save-elephant left">
+            <img src="assets/royal-elephant.png" alt="Ceremonial Elephant" class="elephant-img-light" />
+          </div>
+
+          <div class="date-reels-group">
+            <div class="mughal-plaque">
+              <svg class="plaque-svg" viewBox="0 0 180 112" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M24 16 C48 16, 62 4, 90 4 C118 4, 132 16, 156 16 C168 16, 176 34, 176 56 C176 78, 168 96, 156 96 C132 96, 118 108, 90 108 C62 108, 48 96, 24 96 C12 96, 4 78, 4 56 C4 34, 12 16, 24 16 Z"
+                      fill="#7A1824" stroke="#D4AF37" stroke-width="2.2"/>
+                <path d="M27 21 C49 21, 63 10, 90 10 C117 10, 131 21, 153 21 C163 21, 170 36, 170 56 C170 76, 163 91, 153 91 C131 91, 117 102, 90 102 C63 102, 49 91, 27 91 C17 91, 10 76, 10 56 C10 36, 17 21, 27 21 Z"
+                      fill="none" stroke="rgba(245, 224, 163, 0.45)" stroke-width="1"/>
+              </svg>
+              <div class="badge-label">DATE</div>
+              <div class="badge-window">
+                <div id="reel-date" class="reel-strip">
+                  <span>15</span>
+                  <span>16</span>
+                  <span>17</span>
+                  <span>11</span>
+                  <span>21</span>
+                  <span>18</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mughal-plaque">
+              <svg class="plaque-svg" viewBox="0 0 180 112" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M24 16 C48 16, 62 4, 90 4 C118 4, 132 16, 156 16 C168 16, 176 34, 176 56 C176 78, 168 96, 156 96 C132 96, 118 108, 90 108 C62 108, 48 96, 24 96 C12 96, 4 78, 4 56 C4 34, 12 16, 24 16 Z"
+                      fill="#7A1824" stroke="#D4AF37" stroke-width="2.2"/>
+                <path d="M27 21 C49 21, 63 10, 90 10 C117 10, 131 21, 153 21 C163 21, 170 36, 170 56 C170 76, 163 91, 153 91 C131 91, 117 102, 90 102 C63 102, 49 91, 27 91 C17 91, 10 76, 10 56 C10 36, 17 21, 27 21 Z"
+                      fill="none" stroke="rgba(245, 224, 163, 0.45)" stroke-width="1"/>
+              </svg>
+              <div class="badge-label">MONTH</div>
+              <div class="badge-window">
+                <div id="reel-month" class="reel-strip">
+                  <span>DEC</span>
+                  <span>NOV</span>
+                  <span>FEB</span>
+                  <span>OCT</span>
+                  <span>MAR</span>
+                  <span>JAN</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mughal-plaque">
+              <svg class="plaque-svg" viewBox="0 0 180 112" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M24 16 C48 16, 62 4, 90 4 C118 4, 132 16, 156 16 C168 16, 176 34, 176 56 C176 78, 168 96, 156 96 C132 96, 118 108, 90 108 C62 108, 48 96, 24 96 C12 96, 4 78, 4 56 C4 34, 12 16, 24 16 Z"
+                      fill="#7A1824" stroke="#D4AF37" stroke-width="2.2"/>
+                <path d="M27 21 C49 21, 63 10, 90 10 C117 10, 131 21, 153 21 C163 21, 170 36, 170 56 C170 76, 163 91, 153 91 C131 91, 117 102, 90 102 C63 102, 49 91, 27 91 C17 91, 10 76, 10 56 C10 36, 17 21, 27 21 Z"
+                      fill="none" stroke="rgba(245, 224, 163, 0.45)" stroke-width="1"/>
+              </svg>
+              <div class="badge-label">YEAR</div>
+              <div class="badge-window">
+                <div id="reel-year" class="reel-strip">
+                  <span>2026</span>
+                  <span>2025</span>
+                  <span>2028</span>
+                  <span>2026</span>
+                  <span>2028</span>
+                  <span>2027</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="save-elephant right">
+            <img src="assets/royal-elephant.png" alt="Ceremonial Elephant" class="elephant-img-light mirrored" />
+          </div>
+        </div>
+
+        <div class="reveal-btn-wrap">
+          <button id="reveal-date-btn" class="reveal-pill-btn">Reveal the Date</button>
+          <p id="save-date-caption" class="save-date-caption hidden">Save the Date • Mon, 18 Jan 2027</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: HORIZONTAL HANGING PHOTO & QUOTE GALLERY -->
+    <section id="gallery" class="gallery-scroll-outer">
+      <div class="gallery-sticky-frame">
+        <div class="gallery-top-border" aria-hidden="true">
+          <svg viewBox="0 0 1200 48" preserveAspectRatio="none" fill="none">
+            <path d="M0 24 Q150 16 300 24 T600 24 T900 24 T1200 24" stroke="#8F9E70" stroke-width="1.6" fill="none"/>
+            <g transform="translate(600, 24)">
+              <circle cx="0" cy="0" r="8" fill="#D97A6C"/>
+              <circle cx="-32" cy="-2" r="5" fill="#E8A838"/>
+              <circle cx="32" cy="-2" r="5" fill="#E8A838"/>
+              <circle cx="-68" cy="2" r="4" fill="#F2A9B8"/>
+              <circle cx="68" cy="2" r="4" fill="#F2A9B8"/>
+            </g>
+            <circle cx="240" cy="22" r="5" fill="#D97A6C" opacity="0.75"/>
+            <circle cx="960" cy="22" r="5" fill="#D97A6C" opacity="0.75"/>
+          </svg>
+        </div>
+
+        <div id="gallery-track-wrap" class="gallery-track-wrap">
+          <div class="gallery-string-line"></div>
+          <div id="gallery-track" class="gallery-track">
+            <div class="hanging-card photo-card">
+              <div class="card-hanger">
+                <span class="hanger-ring"></span>
+                <svg class="hanger-strings" viewBox="0 0 160 55" fill="none">
+                  <line x1="80" y1="2" x2="12" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                  <line x1="80" y1="2" x2="148" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                </svg>
+              </div>
+              <div class="maroon-frame portrait-frame">
+                <div class="polaroid-inner">
+                  <img src="assets/couple-1.jpg" alt="Hani and Vishal" />
+                  <p class="polaroid-tag">#HaniWedsVishal</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hanging-card quote-card">
+              <div class="card-hanger">
+                <span class="hanger-ring"></span>
+                <svg class="hanger-strings" viewBox="0 0 160 55" fill="none">
+                  <line x1="80" y1="2" x2="12" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                  <line x1="80" y1="2" x2="148" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                </svg>
+              </div>
+              <div class="maroon-frame portrait-frame quote-inner-frame">
+                <div class="quote-paper">
+                  <p>Sacred union of two palms, auspicious meeting of two souls — bound together in love for seven lifetimes.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hanging-card photo-card-wide">
+              <div class="card-hanger">
+                <span class="hanger-ring"></span>
+                <svg class="hanger-strings" viewBox="0 0 160 55" fill="none">
+                  <line x1="80" y1="2" x2="12" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                  <line x1="80" y1="2" x2="148" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                </svg>
+              </div>
+              <div class="maroon-frame landscape-frame">
+                <div class="polaroid-inner">
+                  <img src="assets/couple-2.jpg" alt="Hani and Vishal - Celebration" />
+                  <p class="polaroid-tag">#HVForever</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hanging-card quote-card">
+              <div class="card-hanger">
+                <span class="hanger-ring"></span>
+                <svg class="hanger-strings" viewBox="0 0 160 55" fill="none">
+                  <line x1="80" y1="2" x2="12" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                  <line x1="80" y1="2" x2="148" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                </svg>
+              </div>
+              <div class="maroon-frame portrait-frame quote-inner-frame">
+                <div class="quote-paper">
+                  <p>From Australia to Gandhinagar &amp; Ahmedabad — come shower your blessings on the newlyweds.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hanging-card photo-card">
+              <div class="card-hanger">
+                <span class="hanger-ring"></span>
+                <svg class="hanger-strings" viewBox="0 0 160 55" fill="none">
+                  <line x1="80" y1="2" x2="12" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                  <line x1="80" y1="2" x2="148" y2="54" stroke="#6E3B3B" stroke-width="1.3"/>
+                </svg>
+              </div>
+              <div class="maroon-frame portrait-frame">
+                <div class="polaroid-inner">
+                  <img src="assets/couple-3.jpg" alt="Hani and Vishal - Joy" />
+                  <p class="polaroid-tag">#18Jan2027</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: WEDDING EVENTS / ITINERARY -->
+    <section id="events" class="maroon-events-section">
+      <!-- Top Row: 3 Cards (Mehendi, Manglik Prasango & Haldi, Sangeet Sandhya) -->
+      <div class="events-row-top">
+        <!-- Mehendi -->
+        <article class="jharokha-card reveal-on-scroll">
+          <div class="jharokha-arch">
+            <svg viewBox="0 0 260 150" fill="none">
+              <path d="M25 145 C25 80, 75 45, 130 14 C185 45, 235 80, 235 145" stroke="#D4AF37" stroke-width="1.8" fill="#FAF4E8"/>
+              <path d="M40 145 Q130 120 220 145" fill="#E8D8BE"/>
+              <path d="M62 72 Q96 92 130 70 Q164 92 198 72" stroke="#E88B28" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M74 62 Q130 82 186 62" stroke="#7A8F55" stroke-width="2.5" fill="none"/>
+              <circle cx="84" cy="78" r="5" fill="#D97A6C"/><circle cx="130" cy="74" r="6" fill="#F4B41A"/><circle cx="176" cy="78" r="5" fill="#D97A6C"/>
+              <ellipse cx="86" cy="128" rx="22" ry="10" fill="#B53827"/>
+              <ellipse cx="174" cy="128" rx="22" ry="10" fill="#E88B28"/>
+              <ellipse cx="130" cy="132" rx="26" ry="9" fill="#D4AF37" stroke="#8E6B1E" stroke-width="1.2"/>
+              <path d="M122 128 L126 112 L130 128 M130 128 L135 110 L139 128" stroke="#4D6B35" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="jharokha-body">
+            <h3>Mehendi</h3>
+            <div class="event-venue-row">
+              <p>Vintage Village Farm,<br />Dastan Circle, Nikol, Ahmedabad</p>
+              <button class="pin-square-btn" data-venue="Vintage Village Farm, Dastan Circle, S.P. Ring Road, Nikol, Ahmedabad" data-event="Mehendi" aria-label="View Mehendi location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <div class="event-time-row">
+              <span>Fri, 15 Jan 2027</span>
+              <span>1:00 PM • Bhojan 5:30 PM</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Manglik Prasango & Haldi -->
+        <article class="jharokha-card reveal-on-scroll">
+          <div class="jharokha-arch">
+            <svg viewBox="0 0 260 150" fill="none">
+              <path d="M25 145 C25 80, 75 45, 130 14 C185 45, 235 80, 235 145" stroke="#D4AF37" stroke-width="1.8" fill="#FAF4E8"/>
+              <line x1="75" y1="52" x2="75" y2="122" stroke="#F4B41A" stroke-width="5" stroke-dasharray="6 4"/>
+              <line x1="102" y1="38" x2="102" y2="120" stroke="#E88B28" stroke-width="5" stroke-dasharray="6 4"/>
+              <line x1="158" y1="38" x2="158" y2="120" stroke="#E88B28" stroke-width="5" stroke-dasharray="6 4"/>
+              <line x1="185" y1="52" x2="185" y2="122" stroke="#F4B41A" stroke-width="5" stroke-dasharray="6 4"/>
+              <ellipse cx="130" cy="128" rx="36" ry="13" fill="#D4AF37" stroke="#8E6B1E" stroke-width="1.5"/>
+              <ellipse cx="130" cy="123" rx="28" ry="8" fill="#F7C948"/>
+              <circle cx="118" cy="121" r="6" fill="#E88B28"/><circle cx="142" cy="121" r="6" fill="#E88B28"/><circle cx="130" cy="117" r="7" fill="#F4B41A"/>
+              <ellipse cx="82" cy="132" rx="14" ry="7" fill="#C99E32"/><ellipse cx="178" cy="132" rx="14" ry="7" fill="#C99E32"/>
+            </svg>
+          </div>
+          <div class="jharokha-body">
+            <h3>Manglik &amp; Haldi</h3>
+            <div class="event-venue-row">
+              <p>41, Gam Kadva Patidar Samaj Wadi,<br />Koba-Adalaj Rd, Gandhinagar</p>
+              <button class="pin-square-btn" data-venue="41, Gam Kadva Patidar Samaj Wadi, Koba-Adalaj Road, Gandhinagar" data-event="Manglik Prasango & Haldi" aria-label="View Manglik & Haldi location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <div class="event-time-row">
+              <span>Sat, 16 Jan 2027</span>
+              <span>8:00 AM • Haldi 3:30 PM</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sangeet Sandhya -->
+        <article class="jharokha-card reveal-on-scroll">
+          <div class="jharokha-arch">
+            <svg viewBox="0 0 260 150" fill="none">
+              <path d="M25 145 C25 80, 75 45, 130 14 C185 45, 235 80, 235 145" stroke="#D4AF37" stroke-width="1.8" fill="#FAF4E8"/>
+              <path d="M54 68 Q130 96 206 68" stroke="#D4AF37" stroke-width="2" fill="none"/>
+              <circle cx="78" cy="76" r="3.5" fill="#F7C948"/><circle cx="104" cy="82" r="3.5" fill="#F7C948"/>
+              <circle cx="130" cy="84" r="4" fill="#F7C948"/><circle cx="156" cy="82" r="3.5" fill="#F7C948"/><circle cx="182" cy="76" r="3.5" fill="#F7C948"/>
+              <rect x="92" y="112" width="76" height="26" rx="12" fill="#8B221B" stroke="#D4AF37" stroke-width="1.5"/>
+              <line x1="106" y1="112" x2="116" y2="138" stroke="#E6C36A" stroke-width="2"/>
+              <line x1="126" y1="112" x2="136" y2="138" stroke="#E6C36A" stroke-width="2"/>
+              <line x1="146" y1="112" x2="156" y2="138" stroke="#E6C36A" stroke-width="2"/>
+              <ellipse cx="92" cy="125" rx="7" ry="13" fill="#F6E9D7" stroke="#8E6B1E" stroke-width="1.2"/>
+              <ellipse cx="168" cy="125" rx="7" ry="13" fill="#F6E9D7" stroke="#8E6B1E" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="jharokha-body">
+            <h3>Sangeet Sandhya</h3>
+            <div class="event-venue-row">
+              <p>Shayona Farm Party Plot,<br />Nana Chiloda, Ahmedabad</p>
+              <button class="pin-square-btn" data-venue="Shayona Farm Party Plot, Nana Chiloda, Ahmedabad" data-event="Sangeet Sandhya" aria-label="View Sangeet location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <div class="event-time-row">
+              <span>Sun, 17 Jan 2027</span>
+              <span>Bhojan 5:30 PM • 7:30 PM</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Center Ornate Gold Lotus Divider -->
+      <div class="events-gold-divider" aria-hidden="true">
+        <svg viewBox="0 0 600 54" fill="none">
+          <line x1="30" y1="27" x2="235" y2="27" stroke="#D4AF37" stroke-width="1.8"/>
+          <line x1="365" y1="27" x2="570" y2="27" stroke="#D4AF37" stroke-width="1.8"/>
+          <path d="M30 27 L46 21 L40 27 L46 33 Z" fill="#D4AF37"/>
+          <path d="M570 27 L554 21 L560 27 L554 33 Z" fill="#D4AF37"/>
+          <path d="M235 27 C245 14, 265 18, 275 27 C265 36, 245 40, 235 27 Z" stroke="#D4AF37" stroke-width="1.3" fill="rgba(212,175,55,0.2)"/>
+          <path d="M365 27 C355 14, 335 18, 325 27 C335 36, 355 40, 365 27 Z" stroke="#D4AF37" stroke-width="1.3" fill="rgba(212,175,55,0.2)"/>
+          <g transform="translate(300, 27)">
+            <ellipse cx="0" cy="-2" rx="11" ry="18" fill="#F2B8C4" stroke="#D4AF37" stroke-width="1.4"/>
+            <ellipse cx="-13" cy="2" rx="9" ry="14" transform="rotate(-30)" fill="#F7D2DA" stroke="#D4AF37" stroke-width="1.1"/>
+            <ellipse cx="13" cy="2" rx="9" ry="14" transform="rotate(30)" fill="#F7D2DA" stroke="#D4AF37" stroke-width="1.1"/>
+            <circle cx="0" cy="4" r="5" fill="#E8A838"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Bottom Row: 2 Larger Cards (Shubh Vivaah / Lagna Utsav & Rudu Mameru) -->
+      <div class="events-row-bottom">
+        <!-- Shubh Vivaah / Lagna Utsav -->
+        <article class="jharokha-card jharokha-large reveal-on-scroll">
+          <div class="jharokha-arch-large">
+            <svg viewBox="0 0 320 220" fill="none">
+              <path d="M34 210 V135 C34 105, 58 92, 74 78 C86 66, 102 52, 118 40 C134 28, 148 18, 160 10 C172 18, 186 28, 202 40 C218 52, 234 66, 246 78 C262 92, 286 105, 286 135 V210 Z"
+                    fill="#FAF4E8" stroke="#D4AF37" stroke-width="1.8"/>
+              <rect x="86" y="78" width="9" height="122" fill="#C99E32"/>
+              <rect x="225" y="78" width="9" height="122" fill="#C99E32"/>
+              <path d="M86 85 Q110 130 92 195" stroke="#EADBC4" stroke-width="16" stroke-linecap="round" fill="none"/>
+              <path d="M234 85 Q210 130 228 195" stroke="#EADBC4" stroke-width="16" stroke-linecap="round" fill="none"/>
+              <path d="M74 78 Q160 40 246 78 L236 92 Q160 66 84 92 Z" fill="#D97A6C" stroke="#D4AF37" stroke-width="1.5"/>
+              <path d="M86 88 Q122 108 160 88 Q198 108 234 88" stroke="#F4B6C2" stroke-width="5" fill="none"/>
+              <circle cx="115" cy="82" r="6" fill="#F4B41A"/><circle cx="160" cy="76" r="7" fill="#F4B41A"/><circle cx="205" cy="82" r="6" fill="#F4B41A"/>
+              <rect x="134" y="176" width="52" height="20" rx="2" fill="#8B221B" stroke="#D4AF37" stroke-width="1.4"/>
+              <path d="M160 146 C150 160, 152 172, 160 176 C168 172, 170 160, 160 146 Z" fill="#F4A236"/>
+              <ellipse cx="110" cy="186" rx="14" ry="8" fill="#B53827"/>
+              <ellipse cx="210" cy="186" rx="14" ry="8" fill="#D4AF37"/>
+            </svg>
+          </div>
+          <div class="jharokha-body">
+            <h3>Shubh Vivaah</h3>
+            <div class="event-venue-row">
+              <p>Ganesha Green Party Plot,<br />Koba-Adalaj Rd, Gandhinagar</p>
+              <button class="pin-square-btn" data-venue="Ganesha Green Party Plot, Koba-Adalaj Road, Gandhinagar" data-event="Shubh Vivaah" aria-label="View Shubh Vivaah location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <div class="event-time-row">
+              <span>Mon, 18 Jan 2027</span>
+              <span>Jaan 4 PM • Hast Melap 7 PM</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Rudu Mameru & Swaruchi Bhojan -->
+        <article class="jharokha-card jharokha-large reveal-on-scroll">
+          <div class="jharokha-arch-large">
+            <svg viewBox="0 0 320 220" fill="none">
+              <path d="M34 210 V135 C34 105, 58 92, 74 78 C86 66, 102 52, 118 40 C134 28, 148 18, 160 10 C172 18, 186 28, 202 40 C218 52, 234 66, 246 78 C262 92, 286 105, 286 135 V210 Z"
+                    fill="#FAF4E8" stroke="#D4AF37" stroke-width="1.8"/>
+              <line x1="160" y1="22" x2="160" y2="54" stroke="#D4AF37" stroke-width="2.2"/>
+              <path d="M122 54 Q160 76 198 54" stroke="#D4AF37" stroke-width="2.2" fill="none"/>
+              <path d="M134 62 Q160 88 186 62" stroke="#D4AF37" stroke-width="1.6" fill="none"/>
+              <circle cx="128" cy="58" r="4" fill="#F7D98B"/><circle cx="144" cy="64" r="4" fill="#F7D98B"/>
+              <circle cx="160" cy="68" r="5" fill="#F7D98B"/><circle cx="176" cy="64" r="4" fill="#F7D98B"/><circle cx="192" cy="58" r="4" fill="#F7D98B"/>
+              <path d="M70 104 Q160 126 250 104" stroke="#F2B8C4" stroke-width="4" fill="none"/>
+              <ellipse cx="160" cy="175" rx="54" ry="20" fill="#F6E9D7" stroke="#C99E32" stroke-width="1.6"/>
+              <rect x="92" y="166" width="16" height="28" rx="5" fill="#C99E32"/>
+              <rect x="212" y="166" width="16" height="28" rx="5" fill="#C99E32"/>
+              <rect x="150" y="188" width="20" height="18" rx="4" fill="#B88B28"/>
+              <circle cx="160" cy="160" r="12" fill="#D97A6C"/>
+              <circle cx="152" cy="153" r="6" fill="#F4B6C2"/>
+              <circle cx="168" cy="153" r="6" fill="#F4B6C2"/>
+              <circle cx="160" cy="148" r="6" fill="#E8A838"/>
+            </svg>
+          </div>
+          <div class="jharokha-body">
+            <h3>Lagna Bhojan &amp; Viday</h3>
+            <div class="event-venue-row">
+              <p>Ganesha Green Party Plot,<br />Koba-Adalaj Rd, Gandhinagar</p>
+              <button class="pin-square-btn" data-venue="Ganesha Green Party Plot, Koba-Adalaj Road, Gandhinagar" data-event="Lagna Bhojan & Kanya Viday" aria-label="View Lagna Bhojan location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <div class="event-time-row">
+              <span>Mon, 18 Jan 2027</span>
+              <span>Bhojan 5:30 PM • Viday 10:45 PM</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="torn-paper-edge"></div>
+    </section>
+
+    <!-- SECTION 8: SNEHADHIN / WITH BEST COMPLIMENTS FROM -->
+    <section id="compliments" class="cream-damask-section compliments-section">
+      <div class="royal-scroll-wrapper landscape-scroll reveal-on-scroll">
+        <div class="scroll-roller scroll-roller-top">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-parchment landscape-parchment">
+          <div class="scroll-inner-content">
+            <h2 class="scroll-heading">Snehadhin &amp; Best Compliments From:</h2>
+            <ul class="compliments-list">
+              <li>Shri Amrutbhai Shivramdas Patel &bull; Shri Ghelabhai Shivramdas Patel</li>
+              <li>Shri Yash Shaileshbhai Patel &bull; Shri Mukeshbhai Ghelabhai Patel</li>
+              <li>Shri Kush Mukeshbhai Patel &bull; Sw. Shri Alpeshbhai Ghelabhai Patel</li>
+              <li>Mameru: Shri Jashvantbhai &amp; Shri Kaushikbhai Sankalchanddas Patel (Ubhal)</li>
+              <li>Shreenand Group &bull; Accurate Industries &bull; Sunrise Engineering</li>
+            </ul>
+          </div>
+        </div>
+        <div class="scroll-roller scroll-roller-bottom">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-hanging-ornament" aria-hidden="true">
+          <svg viewBox="0 0 80 60" fill="none">
+            <path d="M40 2 L40 16" stroke="#C99E32" stroke-width="2"/>
+            <path d="M22 14 C30 8, 50 8, 58 14 C48 22, 32 22, 22 14 Z" fill="#7A8F55" stroke="#C99E32" stroke-width="1"/>
+            <path d="M40 16 C48 26, 52 38, 40 52 C28 38, 32 26, 40 16 Z" fill="#D4AF37" stroke="#8E6B1E" stroke-width="1.2"/>
+            <circle cx="40" cy="30" r="4" fill="#681320"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: NIMANTRAK / THINGS TO NOTE & ACTION ICONS -->
+    <section id="notes" class="cream-damask-section notes-section">
+      <div class="royal-scroll-wrapper landscape-scroll reveal-on-scroll">
+        <div class="scroll-roller scroll-roller-top">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+        <div class="scroll-parchment landscape-parchment">
+          <div class="scroll-inner-content">
+            <h2 class="scroll-heading">Nimantrak</h2>
+            <p class="notes-copy">
+              Shri Shaileshbhai Amrutlal Patel &amp; Smt. Nitaben Shaileshbhai Patel<br />
+              10, Ashwavilla Bunglows, Beside BAPS Swaminarayan Mandir, Raysan, Gandhinagar &bull; Mo: 9925227575
+            </p>
+            <div class="lotus-divider-svg" aria-hidden="true">
+              <svg viewBox="0 0 320 48" fill="none">
+                <path d="M20 24 Q90 12 135 24" stroke="#D4AF37" stroke-width="1.5"/>
+                <path d="M300 24 Q230 12 185 24" stroke="#D4AF37" stroke-width="1.5"/>
+                <g transform="translate(160, 24)">
+                  <ellipse cx="0" cy="-2" rx="10" ry="16" fill="#F6C3CE" stroke="#D4AF37" stroke-width="1.2"/>
+                  <ellipse cx="-11" cy="2" rx="8" ry="13" transform="rotate(-32)" fill="#F9D8DF" stroke="#D4AF37" stroke-width="1"/>
+                  <ellipse cx="11" cy="2" rx="8" ry="13" transform="rotate(32)" fill="#F9D8DF" stroke="#D4AF37" stroke-width="1"/>
+                  <circle cx="0" cy="4" r="4" fill="#E8A838"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-roller scroll-roller-bottom">
+          <div class="roller-cap left"></div>
+          <div class="roller-body"></div>
+          <div class="roller-cap right"></div>
+        </div>
+      </div>
+
+      <!-- 3 Floral-Sprigged Dark Maroon Action Icons -->
+      <div class="action-icons-row">
+        <button id="btn-instagram" class="floral-sprig-btn" aria-label="Couple Instagram" title="Couple Instagram">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#4D0E17" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 44 C10 38, 10 26, 16 18" stroke="#6E2832" stroke-width="1.3"/>
+            <path d="M48 44 C54 38, 54 26, 48 18" stroke="#6E2832" stroke-width="1.3"/>
+            <circle cx="14" cy="20" r="2" fill="#4D0E17"/><circle cx="50" cy="20" r="2" fill="#4D0E17"/>
+            <circle cx="12" cy="34" r="1.8" fill="#4D0E17"/><circle cx="52" cy="34" r="1.8" fill="#4D0E17"/>
+            <rect x="20" y="20" width="24" height="24" rx="6"/>
+            <circle cx="32" cy="32" r="5.5"/>
+            <circle cx="38.5" cy="25.5" r="1.2" fill="#4D0E17"/>
+          </svg>
+        </button>
+
+        <button id="btn-location" class="floral-sprig-btn" aria-label="Venue Location" title="Venue Location">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#4D0E17" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 46 C12 40, 12 28, 18 20" stroke="#6E2832" stroke-width="1.3"/>
+            <path d="M46 46 C52 40, 52 28, 46 20" stroke="#6E2832" stroke-width="1.3"/>
+            <circle cx="16" cy="22" r="2" fill="#4D0E17"/><circle cx="48" cy="22" r="2" fill="#4D0E17"/>
+            <path d="M32 45 C32 45, 42 35, 42 27 A10 10 0 1 0 22 27 C22 35, 32 45, 32 45 Z"/>
+            <circle cx="32" cy="27" r="3.8"/>
+          </svg>
+        </button>
+
+        <button id="btn-calendar" class="floral-sprig-btn" aria-label="Add to Calendar" title="Add to Calendar">
+          <svg viewBox="0 0 64 64" fill="none" stroke="#4D0E17" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 44 C10 38, 10 26, 16 18" stroke="#6E2832" stroke-width="1.3"/>
+            <path d="M48 44 C54 38, 54 26, 48 18" stroke="#6E2832" stroke-width="1.3"/>
+            <circle cx="14" cy="20" r="2" fill="#4D0E17"/><circle cx="50" cy="20" r="2" fill="#4D0E17"/>
+            <rect x="20" y="21" width="24" height="23" rx="3"/>
+            <line x1="27" y1="17" x2="27" y2="24"/>
+            <line x1="37" y1="17" x2="37" y2="24"/>
+            <line x1="20" y1="28" x2="44" y2="28"/>
+            <circle cx="27" cy="34" r="1.2" fill="#4D0E17"/><circle cx="32" cy="34" r="1.2" fill="#4D0E17"/><circle cx="37" cy="34" r="1.2" fill="#4D0E17"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 10: CLOSING EASEL COURTYARD -->
+    <section id="closing" class="closing-easel-section">
+      <div class="cloud-mist-top"></div>
+      <img src="assets/easel-courtyard.jpg" alt="Palace Courtyard Easel" class="closing-bg-img" />
+      <div class="easel-text-overlay">
+        <p class="easel-quote">Your Presence Means the World to Us<br /><span style="font-size:0.78em; font-style:normal;">— Hani &amp; Vishal —</span></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL OVERLAY -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="modal-close-x" class="modal-close-x" aria-label="Close modal">&times;</button>
+      <h3 id="modal-title" class="modal-title">Follow the Couple</h3>
+      <p id="modal-desc" class="modal-desc">Would you like to open the couple's Instagram page?</p>
+      <div class="modal-actions">
+        <a id="modal-primary-btn" href="#" target="_blank" rel="noopener noreferrer" class="modal-btn-primary">Open Instagram</a>
+        <button id="modal-secondary-btn" class="modal-btn-secondary">Not now</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
