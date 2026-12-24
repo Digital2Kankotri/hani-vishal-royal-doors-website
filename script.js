@@ -237,16 +237,6 @@
     if (e.target === modalBackdrop) closeModal();
   });
 
-  document.getElementById('btn-instagram').addEventListener('click', () => {
-    openModal({
-      title: 'Follow the Couple',
-      desc: "Would you like to open Hani & Vishal's wedding Instagram page?",
-      primaryText: 'Open Instagram',
-      primaryHref: 'https://www.instagram.com/',
-      secondaryText: 'Not now',
-    });
-  });
-
   document.getElementById('btn-location').addEventListener('click', () => {
     openModal({
       title: 'Shubh Lagna Venue',
