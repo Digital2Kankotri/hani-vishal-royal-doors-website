@@ -1370,3 +1370,41 @@ body.locked {
     display: none;
   }
 }
+
+
+/* ==================== REALISTIC FLORAL & EVENT ARTWORK ==================== */
+.realistic-divider-img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.realistic-divider-img.wide {
+  max-width: 540px;
+}
+
+.realistic-crown-img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  mix-blend-mode: multiply;
+  display: block;
+  margin: 0 auto;
+}
+
+.realistic-event-img {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  mix-blend-mode: multiply;
+  display: block;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.realistic-event-img.large {
+  max-width: 300px;
+}
