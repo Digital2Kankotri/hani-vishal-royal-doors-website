@@ -402,7 +402,6 @@ body.locked {
   height: clamp(115px, 21vh, 195px);
   width: auto;
   object-fit: contain;
-  mix-blend-mode: multiply;
   filter: drop-shadow(0 6px 14px rgba(92, 17, 28, 0.22));
   animation: coupleGentleFloat 4.8s ease-in-out infinite 2.1s;
 }
