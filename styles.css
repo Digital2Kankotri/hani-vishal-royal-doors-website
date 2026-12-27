@@ -1423,3 +1423,17 @@ body.locked {
   letter-spacing: 0.04em;
   color: #4D0E17;
 }
+
+.event-time-center {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #78201B;
+  text-align: center;
+  margin: -6px 0 12px;
+}
+
+.event-time-row.centered {
+  justify-content: center;
+  font-weight: 500;
+}
