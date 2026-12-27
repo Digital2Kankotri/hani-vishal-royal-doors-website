@@ -138,7 +138,8 @@
     requestAnimationFrame(tick);
   }
 
-  revealBtn.addEventListener('click', () => {
+  if (revealBtn) {
+    revealBtn.addEventListener('click', () => {
     if (dateRevealed) return;
     dateRevealed = true;
 
@@ -156,6 +157,7 @@
       saveDateCaption.classList.remove('hidden');
     }, 1550);
   });
+  }
 
   // =========================================================
   // 4. HORIZONTAL HANGING GALLERY SCROLL SYNC
