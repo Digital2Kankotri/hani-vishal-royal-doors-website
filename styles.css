@@ -809,20 +809,19 @@ body.locked {
    ========================================================= */
 .gallery-scroll-outer {
   position: relative;
-  height: 220vh;
+  height: auto;
+  padding: 48px 16px 60px;
   background-color: var(--cream-base);
   background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='3' fill='%23D99B9B' fill-opacity='0.22'/%3E%3Ccircle cx='90' cy='85' r='3.5' fill='%239DB082' fill-opacity='0.22'/%3E%3Cpath d='M25 32 Q32 22 40 30' stroke='%239DB082' stroke-opacity='0.25' fill='none'/%3E%3C/svg%3E");
 }
 
 .gallery-sticky-frame {
-  position: sticky;
-  top: 0;
-  height: 100vh;
+  position: relative;
+  height: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  overflow: hidden;
-  padding: 24px 0;
+  padding: 12px 0;
 }
 
 .gallery-top-border {
@@ -846,22 +845,15 @@ body.locked {
 }
 
 .gallery-string-line {
-  position: absolute;
-  top: 20px;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(90deg, #6E1824, #8B222D, #6E1824);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-  z-index: 1;
+  display: none;
 }
 
 .gallery-track {
   display: flex;
-  align-items: flex-start;
-  gap: 54px;
-  padding: 0 12vw;
-  will-change: transform;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+  padding: 0;
 }
 
 .hanging-card {

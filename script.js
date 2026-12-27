@@ -160,25 +160,8 @@
   }
 
   // =========================================================
-  // 4. HORIZONTAL HANGING GALLERY SCROLL SYNC
+  // 4. GALLERY (Static Vertical Scroll)
   // =========================================================
-  const galleryOuter = document.getElementById('gallery');
-  const galleryTrack = document.getElementById('gallery-track');
-
-  function updateGalleryPosition() {
-    if (!galleryOuter || !galleryTrack) return;
-    const rect = galleryOuter.getBoundingClientRect();
-    const scrollable = galleryOuter.offsetHeight - window.innerHeight;
-    if (scrollable <= 0) return;
-
-    const progress = Math.min(1, Math.max(0, -rect.top / scrollable));
-    const maxShift = Math.max(0, galleryTrack.scrollWidth - window.innerWidth + 80);
-    galleryTrack.style.transform = `translate3d(${-progress * maxShift}px, 0, 0)`;
-  }
-
-  window.addEventListener('scroll', updateGalleryPosition, { passive: true });
-  window.addEventListener('resize', updateGalleryPosition);
-  updateGalleryPosition();
 
   // =========================================================
   // 5. SCROLL REVEAL OBSERVER
