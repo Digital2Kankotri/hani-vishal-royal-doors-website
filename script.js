@@ -17,61 +17,32 @@
   });
 
   // =========================================================
-  // 2. AUDIO TOGGLE (Gentle Web Audio Chime)
+  // 2. AUDIO TOGGLE (Background Music from assets/bg-music.mp3)
   // =========================================================
   const audioBtn = document.getElementById('audio-toggle');
   const iconOn = document.getElementById('icon-sound-on');
   const iconOff = document.getElementById('icon-sound-off');
 
-  let audioCtx = null;
+  const bgAudio = new Audio('assets/bg-music.mp3');
+  bgAudio.loop = true;
+  bgAudio.volume = 0.65;
+  bgAudio.preload = 'auto';
+
   let isMuted = false;
-  let musicInterval = null;
-
-  function playGentleNote(freq, duration = 2.2, gainLevel = 0.035) {
-    if (!audioCtx || isMuted) return;
-    const now = audioCtx.currentTime;
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(freq, now);
-
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(gainLevel, now + 0.08);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-
-    osc.connect(gain);
-    gain.connect(audioCtx.destination);
-    osc.start(now);
-    osc.stop(now + duration + 0.05);
-  }
 
   function startAmbientChimeIfUnmuted() {
-    if (isMuted || musicInterval) return;
-    if (!audioCtx) {
-      const AudioContext = window.AudioContext || window.webkitAudioContext;
-      if (!AudioContext) return;
-      audioCtx = new AudioContext();
-    }
-    if (audioCtx.state === 'suspended') {
-      audioCtx.resume();
-    }
-    const scale = [261.63, 293.66, 329.63, 392.0, 440.0, 523.25];
-    let step = 0;
-    playGentleNote(scale[0], 2.6, 0.04);
-    musicInterval = setInterval(() => {
-      if (isMuted) return;
-      const note = scale[(step * 2 + (step % 3)) % scale.length];
-      playGentleNote(note, 2.4, 0.03);
-      step++;
-    }, 1800);
+    if (isMuted) return;
+    bgAudio.play().catch(() => {});
   }
 
   audioBtn.addEventListener('click', () => {
     isMuted = !isMuted;
     iconOn.classList.toggle('hidden', isMuted);
     iconOff.classList.toggle('hidden', !isMuted);
-    if (!isMuted) {
-      startAmbientChimeIfUnmuted();
+    if (isMuted) {
+      bgAudio.pause();
+    } else {
+      bgAudio.play().catch(() => {});
     }
   });
 
