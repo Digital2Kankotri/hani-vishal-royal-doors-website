@@ -1217,8 +1217,8 @@ body.locked {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -52%);
-  width: clamp(220px, 34vw, 410px);
+  transform: translate(-50%, -51%);
+  width: clamp(245px, 38.5vw, 465px);
   display: flex;
   flex-direction: column;
   align-items: center;
