@@ -399,7 +399,7 @@ body.locked {
 .mandap-couple-img {
   position: relative;
   z-index: 1;
-  height: clamp(115px, 21vh, 195px);
+  height: clamp(95px, 16.5vh, 155px);
   width: auto;
   object-fit: contain;
   filter: drop-shadow(0 6px 14px rgba(92, 17, 28, 0.22));
