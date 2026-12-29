@@ -963,11 +963,11 @@ body.locked {
 }
 
 .events-row-top {
-  max-width: 1100px;
+  max-width: 1240px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(3, minmax(230px, 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(4, minmax(210px, 1fr));
+  gap: 24px;
 }
 
 .events-row-bottom {
@@ -1436,4 +1436,10 @@ body.locked {
 .event-time-row.centered {
   justify-content: center;
   font-weight: 500;
+}
+
+.aus-small {
+  font-size: 0.62em;
+  font-weight: 500;
+  opacity: 0.9;
 }
